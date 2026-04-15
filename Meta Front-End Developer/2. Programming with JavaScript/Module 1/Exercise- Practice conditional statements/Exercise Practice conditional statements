@@ -1,0 +1,45 @@
+var age = 10
+if (age >= 65) {
+    console.log("You get your income from your pension")
+} else if (age < 65 && age >= 18) {
+    console.log("Each month you get a salary")
+} else if (age < 18) {
+    console.log("You get an allowance")
+} else {
+    console.log("The value of the age variable is not numerical")
+}
+
+var day = "Sunday"
+
+switch (day) {
+    case 0:
+        day = "Monday";
+        console.log('Work')
+        break;
+    case 1:
+        day = "Tuesday";
+        console.log('Guitar')
+        break;
+    case 2:
+        day = "Wednesday";
+        console.log('Exercise')
+        break;
+    case 3:
+        day = "Thursday";
+        console.log('Swimming')
+        break;
+    case 4:
+        day = "Friday";
+        console.log('Beer')
+        break;
+    case 5:
+        day = "Saturday";
+        console.log('Shopping')
+        break;
+    case 6:
+        day = "Sunday";
+        console.log('Day off')
+        break;
+    default:
+        console.log('There is no such day')
+}
